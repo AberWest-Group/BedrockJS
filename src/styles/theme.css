@@ -114,6 +114,9 @@
   --input: rgba(17, 20, 24, 0.2);
   --ring: rgba(45, 114, 210, 0.6);
 
+  /* Dialog header / footer bars (darker than the dialog body) */
+  --dialog-chrome: var(--bp-light-gray-4);
+
   /* Data table */
   --table-header: var(--bp-light-gray-5);
   --table-grid: rgba(17, 20, 24, 0.15);
@@ -171,6 +174,8 @@
   --border: rgba(255, 255, 255, 0.2);
   --input: rgba(255, 255, 255, 0.2);
   --ring: rgba(138, 187, 255, 0.6);
+
+  --dialog-chrome: var(--bp-dark-gray-1);
 
   --table-header: var(--bp-dark-gray-3);
   --table-grid: rgba(255, 255, 255, 0.15);
@@ -257,6 +262,7 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-dialog-chrome: var(--dialog-chrome);
   --color-table-header: var(--table-header);
   --color-table-grid: var(--table-grid);
   --color-table-stripe: var(--table-stripe);

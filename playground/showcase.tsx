@@ -483,8 +483,10 @@ const sections: SectionDef[] = [
         <B.AlertDialogContent>
           <B.AlertDialogHeader>
             <B.AlertDialogTitle>Delete this project?</B.AlertDialogTitle>
-            <B.AlertDialogDescription>This permanently deletes the project and its data.</B.AlertDialogDescription>
           </B.AlertDialogHeader>
+          <B.AlertDialogBody>
+            <B.AlertDialogDescription>This permanently deletes the project and its data.</B.AlertDialogDescription>
+          </B.AlertDialogBody>
           <B.AlertDialogFooter>
             <B.AlertDialogCancel>Cancel</B.AlertDialogCancel>
             <B.AlertDialogAction>Delete</B.AlertDialogAction>
@@ -810,10 +812,10 @@ const sections: SectionDef[] = [
             <B.DialogTitle>Edit profile</B.DialogTitle>
             <B.DialogDescription>Make changes to your profile, then save.</B.DialogDescription>
           </B.DialogHeader>
-          <div className="flex flex-col gap-3">
+          <B.DialogBody className="gap-3">
             <B.Label htmlFor="dlg-name">Name</B.Label>
             <B.Input id="dlg-name" defaultValue="Alex Rivera" />
-          </div>
+          </B.DialogBody>
           <B.DialogFooter>
             <B.DialogClose asChild>
               <B.Button variant="secondary">Cancel</B.Button>
